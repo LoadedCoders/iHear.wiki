@@ -1,6 +1,6 @@
 Welcome to the iHear wiki!
 
-## Story
+## Introduction
 
 Specific sound settings at specific geo location.
 Specific sound settings at specific context.
