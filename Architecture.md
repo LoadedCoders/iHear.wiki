@@ -5,4 +5,3 @@ The main components of the project.
 3. Apache Kafka
 4. iOS
 5. MongoDB
-
